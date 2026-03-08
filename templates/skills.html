@@ -1,0 +1,27 @@
+{% extends 'home.html' %}
+{% block homeOnly %}{% endblock homeOnly %}
+
+{% block content %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/skills.css' %}" />
+
+    <div class="skills" style="font-size: 28px">
+      <h3>My Skills:</h3>
+      <ul class="skills-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript (Core & Advanced)</li>
+        <li>jQuery</li>
+        <li>ES6 (ECMAScript)</li>
+        <li>Bootstrap</li>
+        <li>ReactJS</li>
+        <li>C</li>
+        <li>C++</li>
+        <li>Python (Core & Advanced)</li>
+        <li>Django</li>
+        <li>SQL</li>
+        <li>PL/SQL</li>
+      </ul>
+    </div>
+{% endblock content %}
+    

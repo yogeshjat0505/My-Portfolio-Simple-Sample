@@ -1,0 +1,58 @@
+body {
+  background: #0f172a; /* dark slate background */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.skills {
+  max-width: 700px;
+  margin: 80px auto;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  color: white;
+  text-align: center;
+  animation: fadeInUp 1s ease-out;
+}
+
+.skills h3 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #38bdf8; /* sky blue */
+}
+
+.skills-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.skills-list li {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px 20px;
+  border-radius: 12px;
+  transition: transform 0.3s ease, background 0.3s ease;
+  font-size: 1.1rem;
+}
+
+.skills-list li:hover {
+  background: #38bdf8;
+  color: #0f172a;
+  transform: translateY(-5px) scale(1.05);
+}
+
+/* Entrance animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

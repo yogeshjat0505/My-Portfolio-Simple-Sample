@@ -1,0 +1,25 @@
+{% extends 'home.html' %} {% block content %}
+{% block homeOnly %}{% endblock homeOnly %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="{% static 'css/profile.css' %}" />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  </head>
+  <body>
+    {%include "overallsize.html"%}
+    <h2>Upload and View Image</h2>
+    <input type="file" id="imageInput" accept="image/*" onchange="previewImage(event)" />
+
+    <div>
+      <img id="image-preview" />
+    </div>
+
+    <div style="padding-top: 50px;">{%include "button.html"%}</div>
+    <script src="{% static 'js/profile.js' %}"></script>
+  </body>
+</html>
+{% endblock content %}

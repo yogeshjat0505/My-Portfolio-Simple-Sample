@@ -1,0 +1,26 @@
+.no-data {
+  color: white;
+  font-size: 2.5rem;
+  text-align: center;
+  margin-top: 100px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  opacity: 0;
+  animation: fadeInPop 1.2s ease-out infinite alternate;
+  font-weight: 600;
+}
+
+@keyframes fadeInPop {
+  0% {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.05);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

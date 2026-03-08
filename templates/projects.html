@@ -1,0 +1,10 @@
+{% extends 'home.html' %}
+{% block homeOnly %}{% endblock homeOnly %}
+{% block content %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/projects.css' %}" />
+
+{%include "overallsize.html"%}
+    <h1 class="no-data">NOTHING TO SHOW</h1>
+{% endblock content %}
+    

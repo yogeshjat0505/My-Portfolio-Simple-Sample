@@ -1,0 +1,59 @@
+{% extends 'home.html' %}
+
+{% block homeOnly %}{% endblock homeOnly %}
+{% block content %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/contact.css' %}" />
+
+<div class="contact-section">
+  <h2>Contact Me</h2>
+  <p>Have a question, opportunity,</p>
+  <p>or just want to connect?</p>
+
+  <form id="contactForm" action="mailto:your-email@example.com" method="POST" enctype="text/plain">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+    <div id="emailError" class="error-message">Email must end with "@gmail.com"</div>
+
+    <label for="phone">Phone Number:</label>
+    <input type="tel" id="phone" name="phone" required>
+    <div id="phoneError" class="error-message">Phone number must contain only digits and be 10 digits number.</div>
+
+    <label for="gender">Gender:</label>
+    <select id="gender" name="gender" required>
+      <option value="" selected hidden>Select your gender</option>
+      <option value="Male">Male</option>
+      <option value="Female">Female</option>
+      <option value="Other">Other</option>
+    </select>
+
+    <label for="subject">Subject:</label>
+    <input type="text" id="subject" name="subject" required>
+    <div id="subjectError" class="error-message">Subject must be at least 5 characters long.</div>
+
+    <!-- New Password Section -->
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required>
+    <div id="passwordError" class="error-message">
+      Password must be at least 8 characters long and include at least one uppercase letter, one digit, and one special character.
+    </div>
+
+    <label for="message">Message:</label>
+    <textarea id="message" name="message" rows="4" required></textarea>
+
+    <button type="submit" id="submitBtn" disabled>Send</button>
+  </form>
+
+  <div class="contact-links" style="margin-top: 20px;">
+    <p>Email: <a href="">your-email@example.com</a></p>
+    <p>GitHub: <a href="" target="">@yourusername</a></p>
+    <p>LinkedIn: <a href="" target="">linkedin.com/in/yourprofile</a></p>
+  </div>
+</div>
+
+<script src="{% static 'js/contact.js' %}"></script>
+
+{% endblock content %}
